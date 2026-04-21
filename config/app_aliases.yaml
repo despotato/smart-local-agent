@@ -1,0 +1,24 @@
+apps:
+  chrome:
+    aliases:
+      - google chrome
+      - chrome
+    executable_candidates:
+      - chrome.exe
+      - Google\Chrome\Application\chrome.exe
+      - Google\Chrome\Application\chrome
+  discord:
+    aliases:
+      - discord
+    executable_candidates:
+      - Discord.exe
+      - discord.exe
+      - Discord\Update.exe
+    launch_args:
+      - --processStart
+      - Discord.exe
+urls:
+  instagram:
+    aliases:
+      - instagram
+    url: https://www.instagram.com/

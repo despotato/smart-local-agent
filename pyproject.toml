@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-local-agent"
+version = "0.1.0"
+description = "Fully local Windows AI assistant scaffold."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+voice = [
+  "sounddevice>=0.5",
+  "faster-whisper>=1.0",
+  "silero-vad>=5.0",
+  "pyttsx3>=2.90",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["app/tests"]
+addopts = "-p no:cacheprovider"

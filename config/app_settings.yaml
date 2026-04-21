@@ -1,0 +1,29 @@
+app:
+  name: Smart Local Agent
+  environment: development
+  log_level: INFO
+audio:
+  sample_rate_hz: 16000
+  chunk_size: 1024
+  channels: 1
+  audio_enabled: false
+  text_only_mode: true
+  vad_enabled: false
+  stt_enabled: false
+  tts_enabled: false
+  input_backend: sounddevice
+  vad_backend: silero_vad
+  stt_backend: faster_whisper
+  tts_backend: pyttsx3
+  utterance_silence_chunks: 8
+  max_utterance_chunks: 512
+  stt_model_name: small
+  stt_device: cpu
+  stt_compute_type: int8
+  tts_voice: default
+brain:
+  max_history_messages: 12
+browser:
+  default_profile: local
+daemon:
+  tick_interval_seconds: 1.0

@@ -1,0 +1,2 @@
+"""Smart Local Agent package."""
+

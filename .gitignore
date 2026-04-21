@@ -1,0 +1,12 @@
+.venv/
+.pytest_cache/
+.pytest_tmp/
+.test_artifacts/
+.claude/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+.env.*
+!*.example
